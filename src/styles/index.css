@@ -1,0 +1,64 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --couleur-principale: #AB3500;
+  --couleur-sombre: #7C2D12;
+  --couleur-claire: #FFF3EE;
+  --couleur-bordure: #F0E8E4;
+  --couleur-bleue: #23619D;
+  --couleur-fond: #F9F9F9;
+  --couleur-texte: #1a1a1a;
+  --couleur-gris: #999999;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  font-family: "Georgia", serif;
+  background-color: var(--couleur-fond);
+  color: var(--couleur-texte);
+  line-height: 1.5;
+}
+
+input, select, textarea, button {
+  font-family: "Georgia", serif;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: var(--couleur-principale) !important;
+  box-shadow: 0 0 0 3px rgba(171, 53, 0, 0.08);
+}
+
+button:hover {
+  opacity: 0.92;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--couleur-fond);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--couleur-bordure);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4B8B0;
+}
+
+::selection {
+  background: rgba(171, 53, 0, 0.12);
+  color: var(--couleur-sombre);
+}
